@@ -1,0 +1,7 @@
+add icont to see the password for edit and view
+
+
+now i want you to add an option that if there is no ServicelayerURL while adding new project SAp usernaame and SAP password is not required
+
+
+

@@ -1,0 +1,50 @@
+for post
+/projectsetting
+
+{
+  "id": 0,
+  "companyName": "string",
+  "b1LoginURL": "string",
+  "serverName": "string",
+  "databaseName": "string",
+  "dbUserName": "string",
+  "dbPassword": "string",
+  "sapUserName": "string",
+  "sapPassword": "string",
+  "projectName": "string"
+}
+
+for get
+/projectsetting
+
+[
+  {
+    "projectName": "Innonex",
+    "companyName": "Shaheen",
+    "databaseName": "Shaheen",
+    "serverName": "81.0.220.119",
+    "b1LoginURL": "https://81.0.220.119:50000",
+    "createdBy": "luqman uddin",
+    "createdDate": "2024-12-26T00:00:00",
+    "status": "Active"
+  }
+]
+
+
+for post update
+/projectsetting/{type}
+
+{
+  {
+  "id": 0,
+  "companyName": "string",
+  "b1LoginURL": "string",
+  "serverName": "string",
+  "databaseName": "string",
+  "dbUserName": "string",
+  "dbPassword": "string",
+  "sapUserName": "string",
+  "sapPassword": "string",
+  "projectName": "string"
+}
+}
